@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Настольные Часы</string>
+
+    <string-array name="clock_styles">
+        <item>Цифровые</item>
+        <item>Аналоговые</item>
+        <item>ЭЛТ (зелёный)</item>
+        <item>ЭЛТ (красный)</item>
+        <item>ЭЛТ (синий)</item>
+    </string-array>
+
+    <string-array name="clock_style_values">
+        <item>digital</item>
+        <item>analog</item>
+        <item>retro_green</item>
+        <item>retro_red</item>
+        <item>retro_blue</item>
+    </string-array>
+
+    <string-array name="theme_entries">
+        <item>Светлая</item>
+        <item>Тёмная</item>
+        <item>Автоматически</item>
+    </string-array>
+
+    <string-array name="theme_values">
+        <item>light</item>
+        <item>dark</item>
+        <item>auto</item>
+    </string-array>
+
+    <string-array name="clock_fonts">
+        <item>Моноширинный</item>
+        <item>Без засечек</item>
+        <item>С засечками</item>
+    </string-array>
+
+    <string-array name="clock_font_values">
+        <item>monospace</item>
+        <item>sans-serif</item>
+        <item>serif</item>
+    </string-array>
+</resources>

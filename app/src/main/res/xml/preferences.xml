@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <ListPreference
+        android:key="clock_style"
+        android:title="Стиль часов"
+        android:summary="%s"
+        android:entries="@array/clock_styles"
+        android:entryValues="@array/clock_style_values"
+        android:defaultValue="digital" />
+
+    <SwitchPreference
+        android:key="keep_screen_on_charging"
+        android:title="Постоянный экран при зарядке"
+        android:summary="Экран не будет гаснуть при подключённой зарядке"
+        android:defaultValue="true" />
+
+    <SwitchPreference
+        android:key="show_battery"
+        android:title="Показывать заряд"
+        android:defaultValue="true" />
+
+    <SwitchPreference
+        android:key="lock_orientation"
+        android:title="Блокировка поворота"
+        android:summary="Запрещает поворот экрана в горизонтальном режиме"
+        android:defaultValue="false" />
+
+    <EditTextPreference
+        android:key="city_name"
+        android:title="Город"
+        android:summary="%s"
+        android:defaultValue="Moscow" />
+
+    <androidx.preference.SeekBarPreference
+        android:key="clock_size"
+        android:title="Размер часов"
+        android:summary="%s"
+        android:max="120"
+        android:min="20"
+        android:defaultValue="64" />
+
+    <androidx.preference.SeekBarPreference
+        android:key="date_size"
+        android:title="Размер даты"
+        android:summary="%s"
+        android:max="40"
+        android:min="14"
+        android:defaultValue="24" />
+
+    <androidx.preference.SeekBarPreference
+        android:key="brightness_level"
+        android:title="Яркость экрана"
+        android:summary="%s"
+        android:max="100"
+        android:min="10"
+        android:defaultValue="100" />
+
+    <SwitchPreference
+        android:key="auto_brightness"
+        android:title="Автояркость"
+        android:summary="Яркость меняется в зависимости от времени суток"
+        android:defaultValue="true" />
+
+    <ListPreference
+        android:key="app_theme"
+        android:title="Тема"
+        android:summary="%s"
+        android:entries="@array/theme_entries"
+        android:entryValues="@array/theme_values"
+        android:defaultValue="auto" />
+
+    <EditTextPreference
+        android:key="night_start"
+        android:title="Начало тёмной темы (чч:мм)"
+        android:summary="%s"
+        android:defaultValue="20:00"
+        android:inputType="text" />
+
+    <EditTextPreference
+        android:key="night_end"
+        android:title="Конец тёмной темы (чч:мм)"
+        android:summary="%s"
+        android:defaultValue="07:00"
+        android:inputType="text" />
+
+    <ListPreference
+        android:key="clock_font"
+        android:title="Шрифт часов"
+        android:summary="%s"
+        android:entries="@array/clock_fonts"
+        android:entryValues="@array/clock_font_values"
+        android:defaultValue="monospace" />
+
+</PreferenceScreen>
