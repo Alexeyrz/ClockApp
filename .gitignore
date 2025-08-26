@@ -1,0 +1,16 @@
+# Android
+/build/
+/app/build/
+.gradle/
+local.properties
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+out/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
